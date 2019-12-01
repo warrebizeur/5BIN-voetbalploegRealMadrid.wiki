@@ -238,6 +238,7 @@ Leganés
 24
 -16
 6
+
 GS=gespeeld
 W=winst
 GL=gelijk
