@@ -17,6 +17,8 @@ DV
 DT
 DS
 P
+
+
 1
 Barcelona
 13
@@ -26,29 +28,18 @@ Barcelona
 35
 16
 19
-
 28
 
 2
-
-
 Real Madrid
-
 13
-
 8
-
 4
 1
-
 28
-
 10
-
 18
-
 28
-
 3
 
 
